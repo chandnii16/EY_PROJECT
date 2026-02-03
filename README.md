@@ -65,4 +65,4 @@ Microphone required; camera optional
 
 Open source and free for educational use. Contributions welcome via issues or pull requests.
 
-Made with ❤️ for aspiring public speakers worldwide
+Made with ❤️ for aspiring public speakers worldwide.
